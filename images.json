@@ -1,0 +1,90 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺下方橫幅",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, wide 16:9 landscape: a brass balance scale of justice standing on a wooden desk in the foreground, behind it layered misty mountain ridges in deep ink navy and muted sage green, a soft golden morning sun rising over the mountains, a calm harbour with small boats far in the distance, warm cream sky, gentle paper texture, deep ink navy, brass gold and terracotta palette, serene and hopeful mood, no people, no text, no letters, no watermark",
+    "caption": "天平立於千山與安平港灣晨光之前",
+    "alt": "天平立於千山與安平港灣晨光之前的插畫"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "專長大卡片（民事訴訟）／媒體 M-08 縮圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, wide 16:9: an empty dignified courtroom interior seen from the side, tall wooden judge bench, warm wood panelling, a brass balance scale and a neat stack of case files tied with string on the bench, tall windows with soft golden morning light, deep ink navy, brass gold, warm cream and terracotta palette, calm and trustworthy mood, no people, no text, no letters, no watermark",
+    "caption": "法庭內法官席上的天平與卷宗",
+    "alt": "法庭內法官席上的天平與卷宗插畫"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "專長小卡（家事案件）／公益足跡",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, 4:3: a cozy Taiwanese family home interior at golden hour, a round wooden table with tea cups, a small potted plant, a window showing soft green hills, two empty chairs facing each other in warm conversation, a folded paper crane on the table symbolising reconciliation, deep ink navy, brass gold, warm cream and terracotta palette, gentle and hopeful mood, no people, no text, no letters, no watermark",
+    "caption": "家中圓桌、茶杯與紙鶴，象徵家事和解",
+    "alt": "溫暖家中圓桌與紙鶴的家事和解插畫"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "專長小卡（刑事辯護）／媒體 M-09 縮圖",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, 4:3 still life: a wooden gavel resting on its sound block beside a brass balance scale, a neatly tied bundle of case files and a small olive branch on a dark navy wooden desk, soft warm window light from the left, deep ink navy, brass gold, warm cream and terracotta palette, solemn but hopeful mood, no people, no text, no letters, no watermark",
+    "caption": "法槌、天平與卷宗靜物",
+    "alt": "法槌、天平與卷宗的刑事辯護插畫"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "專長小卡（土地・債權）／聯絡區",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, 4:3: the old streets of Anping in Tainan at golden hour, a historic red-brick fort wall and tiled rooftops, a calm canal with a small fishing boat, a hand-drawn style land parcel map with fields and a compass rose lying on a wooden table in the foreground, deep ink navy, brass gold, warm cream and terracotta palette, no people, no text, no letters, no watermark",
+    "caption": "安平古堡運河與土地圖",
+    "alt": "安平古堡運河與土地圖的土地債權插畫"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "生活事蹟時間軸（退休轉任）",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, wide 16:9: a winding wooden mountain trail with steps climbing through green bamboo and grass toward a golden sunrise, layered mountain ridges fading into warm mist, a tiny distant hiker silhouette with a backpack seen from behind on the trail, deep ink navy, brass gold, warm cream and sage green palette, hopeful and uplifting mood, no text, no letters, no watermark",
+    "caption": "山間木棧道通往日出",
+    "alt": "山間木棧道通往日出的登山插畫"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "專長小卡（法律諮詢）／公益足跡／媒體 M-06、M-07 縮圖",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, 4:3: a bright community legal consultation scene viewed from behind, a wooden table with tea cups, paper documents and a small brass scale, warm sunlight through a window, a bulletin board with blank paper notices, people shown only as soft distant back silhouettes with no visible faces, deep ink navy, brass gold, warm cream and terracotta palette, welcoming mood, no text, no letters, no watermark",
+    "caption": "社區法律諮詢桌邊談話（僅背影剪影）",
+    "alt": "社區法律諮詢桌邊談話的插畫"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/IMG-008.webp",
+    "section": "生活事蹟時間軸（法官 25 年）／媒體 M-03、M-04、M-05、M-10 縮圖",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm flat gouache paper-cut illustration, 4:3: a neat stack of official documents tied with red string on a dark navy wooden desk, a round red seal stamp beside them, a brass balance scale in soft focus behind, a fountain pen and reading glasses, warm golden window light, deep ink navy, brass gold, warm cream and terracotta palette, no people, no text, no letters, no watermark",
+    "caption": "綁著紅繩的卷宗、印章與鋼筆",
+    "alt": "綁著紅繩的卷宗與印章的插畫"
+  }
+]
